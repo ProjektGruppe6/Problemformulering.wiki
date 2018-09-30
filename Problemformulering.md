@@ -5,9 +5,9 @@
 **Problemstillinger:**
 
 - Hvordan kan et program være behjælpelig med at øge de faglige kompetencer i 
-  forbindelse med 1.semester i Software Engineering på SDU.
+  forbindelse med 1.semester i Software Engineering på SDU?
 
-- Hvordan implementeres det i undervisning øjemed?
+- Hvordan kan programmet anvendes i undervisningen?
 
 - 
 	
